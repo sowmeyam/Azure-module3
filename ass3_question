@@ -1,0 +1,4 @@
+Tasks To Be Performed:
+1. Create two storage accounts and create a container inside it
+2. Upload some data to the first Blob service
+3. Using Data Factory copy data to the second storage service’s container
