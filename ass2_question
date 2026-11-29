@@ -1,0 +1,5 @@
+Tasks To Be Performed:
+Do the following using the Storage explorer:
+1. Create a file share using the Storage explorer
+2. Upload files to the blob service
+3. Create an Azure Table and insert a record
